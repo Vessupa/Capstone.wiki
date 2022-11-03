@@ -30,7 +30,7 @@ When "Domain Functions" is pressed, a menu appears
 
      After that was done, I needed to have the menu options issue a command when pressed. The final version of each of these options will have an input field to tell Automae different variables. For Example, the user would click "Add user to Domain". Next a text box would appear to specify username, user password, the first and last name of the account owner, and domain name. As the project progresses, I will make it possible to "save" different variables like domain name or even a password you give all users before they are forced to change it after the first log on. This is a slight but crucial change in terms of my project when it's main focus is to limit human interaction, so it will have to be implemented in the final product.
      
-     Below is the result of pressing the menu item "Add user to Domain". I automatically put in the parameters for user name (Eli) first and last name (Eli Hammond) and domain controller(asani.local). These would be the parameters that would need the input values from the person utilizing Automae.
+     Below is the result of pressing the menu item "Add user to Domain". I automatically put in the parameters for user name (Eli), first and last name (Eli Hammond), Organizational Unit (In this case it's "Headquarters") and domain controller(asani.local). These would be the parameters that would need the input values from the person utilizing Automae.
 
 Example code:  
 
@@ -46,5 +46,11 @@ Same would be done for a domain named "hello.hi"
 dc=hello,dc=hi
 ]
 
+Now for the implementation. This is what my the "Headquarters" Organizational Unit looks like before the user Eli is added through Automae:
 
+![image](https://user-images.githubusercontent.com/71196761/199826668-a23b1c28-2dae-4585-9a52-bcafae6b517c.png)
+
+And this is what happens when "Add user to Domain" is pressed
+
+![Add_User_Eli](https://user-images.githubusercontent.com/71196761/199827362-ef273900-0112-481e-bbf9-a0d4e3a845a0.PNG)
 
