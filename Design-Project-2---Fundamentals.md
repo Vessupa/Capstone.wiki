@@ -12,3 +12,11 @@ At this point I'm having trouble reseting the window to go back to the default s
 ![elements](https://user-images.githubusercontent.com/71196761/204338862-300e6dfa-d18b-4f0a-b032-fe7df4c5c54b.PNG)
 
 The resetting of elements will be the focus of this Design Project, due to the fact that the implementation will be replicated with every function completed within Automae.
+
+Additionally for Project 2, I will be focusing on a few other functions that the "Domain Functions" menu has to offer. These are:
+
+* List all users in Domain
+* Add a computer or workstation to Domain
+* List current computers in Domain
+
+![Project 2](https://user-images.githubusercontent.com/71196761/204363382-3b334b87-d42a-4923-bc06-4305f99977f4.PNG)
