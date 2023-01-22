@@ -2,7 +2,6 @@ Abstract
 Automae is a program meant to improve workflow efficiency for System Administrators that manage Windows systems. With the use of Command Prompt, and Powershell, Automae aims to automate tasks such as modifying roles and features, organizing items in organizational units, modifying objects in the domain, and many more operations to come. 
 
 Problem
-
 Many automation programs offer very useful functions that the majority of System Administrators would love to have. The problem I’m trying to solve is the speed at which these operations can be completed and to preserve as much space as possible (some applications are pretty large in size). Another problem that I want to tackle is getting Administrators to different features that are already accessible from the command line to lighten the workload on your cpu.
 
 Purposes
