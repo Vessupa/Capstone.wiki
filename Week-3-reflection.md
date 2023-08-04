@@ -2,6 +2,7 @@ Task:
 
 Formulate code to create an organizational unit, add, remove, and modify object privileges within the unit. Additionally, modify the group of existing users on the network.
 
+
 Issues encountered and how you addressed them:
 
 I’ve tried to make users as buttons in the past, but I ran into a bug or two that I haven’t revisited. One was separating a username into two if there was a space in between, and another was making buttons for each individual character in a username. To combat this I may need to make a menu with the list of usernames from a file that records the output of “net users /domain”, which displays every username in the domain.
