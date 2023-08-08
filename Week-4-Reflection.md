@@ -1,4 +1,4 @@
-Summary of accomplishments, tasks worked on, tasks completed:
+### Summary of accomplishments, tasks worked on, tasks completed: ###
 
 * Create the "Add" OU function
 ![image](https://github.com/Vessupa/Capstone/assets/71196761/f4a1b0ec-a883-402c-b941-d408260d3cf4)
@@ -36,14 +36,14 @@ Status: Incomplete
 
 Status: Complete
 
-Issues encountered and how you addressed them
+### Issues encountered and how you addressed them ###
 
 Originally I wanted to include the OU properties in the "Add OU" function, but after some thought I figured that I would just put them in the "Modify OU" function only. Additionally, I've been having trouble creating a check box system, along with a way to add parameters to a line of code based on the checkboxes. I may need to put the code in a list and then insert each piece based on selection, then turn the list into a string that you could run as code.
 
-Skills acquired or strengthened and lessons learned
+### Skills acquired or strengthened and lessons learned ###
 
 Learned how to create an OU using "dsadd" and delete assets within the units. Also learned how to clear tk windows and make everything run nicer without cluttering them with elements. Have current documentation on how to modify OU properties so I can work out the kinks and finish the task.
 
-Thoughts/ideas that may impact the next week of work on your Capstone
+### Thoughts/ideas that may impact the next week of work on your Capstone ###
 
 As mentioned before, I will try using a list that will be edited depending on checkboxes. There is still an issue where groups made with multiple words "Hyper-V" aren't properly interacted with. To combat this I will try to get the list object and print it out to see if the specific element is causing syntax errors.
