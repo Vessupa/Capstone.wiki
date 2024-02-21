@@ -36,7 +36,7 @@ Status: Incomplete
 
 Status: Complete
 
-### Issues encountered and how you addressed them ###
+### Issues encountered and how they were addressed: ###
 
 Originally I wanted to include the OU properties in the "Add OU" function, but after some thought I figured that I would just put them in the "Modify OU" function only. Additionally, I've been having trouble creating a check box system, along with a way to add parameters to a line of code based on the checkboxes. I may need to put the code in a list and then insert each piece based on selection, then turn the list into a string that you could run as code.
 
