@@ -12,7 +12,7 @@ Notify the user that a restart might be required
 Completed
 
 
-### Issues encountered and how you addressed them ###
+### Issues encountered and how they were addressed: ###
 
 
 As mentioned before, I wanted to make a checkbox system for the features, this way the admin is able to pick and choose without having to enable them one by one. Unfortunately I couldn’t figure out how to make each checkbox unique without having to make them manually myself (which would take way too long). So I made two list that have the feature names of enabled and disabled features based on the state they’re in.
