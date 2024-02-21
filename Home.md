@@ -1,1 +1,1 @@
-The is the homepage for Automae's documentation. Click the pages on the right to browse through the program's progression.
+Automae will be a standalone program used for automating Active Directory and Domain Service functions quickly on Linux (ubuntu) and Windows systems respectively. My goal is to make Administration Management more efficient and faster to implement in the workforce. To the right are the pages that outline the steps that it took to create Automae, including the different issues that appeared during the process.
