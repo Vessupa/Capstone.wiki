@@ -15,7 +15,7 @@ Description, Street Address, City, State/province, Zip/Postal Code and Country/R
 Completed
 
 
-### Issues encountered and how you addressed them. ###
+### Issues encountered and how they were addressed: ###
 
 
    The major issue that I encountered in this sprint was only the syntax of the “Modify OU” PowerShell code. Once I figured this out by testing it on the VM in the command line, it went pretty smooth from there. This is including the checkbox elements that I’ve been experimenting with. 
